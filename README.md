@@ -14,11 +14,11 @@
 [![Steam Deck and handhelds](https://img.shields.io/badge/Steam%20Deck%20%26%20handhelds-controller%20ready-1A9FFF?logo=steam&logoColor=white)](#linux-any-distro-x86_64-and-arm64)
 [![Rust 1.95+](https://img.shields.io/badge/Rust-1.95%2B-CE422B?logo=rust)](#building-from-source)
 [![Made with Slint](https://img.shields.io/badge/UI-Slint-2379F4)](https://slint.dev)
-![Mostly coded by Claude Code](https://img.shields.io/badge/mostly%20coded%20by-Claude%20Code-D97757)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-D97757)
 ![Last commit](https://img.shields.io/github/last-commit/GoboVR/megamix-mod-manager)
 
 > [!WARNING]
-> **Mostly coded by Claude Code.** This project was written mostly by an AI coding assistant and only lightly reviewed by a human. It changes the game's files and mods, so back up your game folder and saves before you install anything, and read the code before you trust it.
+> **AI-assisted.** This project was written with an AI coding assistant and only lightly reviewed by a human. It changes the game's files and mods, so back up your game folder and saves before you install anything, and read the code before you trust it.
 
 A mod manager for **Hatsune Miku: Project DIVA Mega Mix+** on PC, for mods that use
 [DivaModLoader](https://github.com/blueskythlikesclouds/DivaModLoader). It works on
