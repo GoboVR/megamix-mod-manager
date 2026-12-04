@@ -14,7 +14,7 @@
 [![Steam Deck and handhelds](https://img.shields.io/badge/Steam%20Deck%20%26%20handhelds-controller%20ready-1A9FFF?logo=steam&logoColor=white)](#linux-any-distro-x86_64-and-arm64)
 [![Rust 1.95+](https://img.shields.io/badge/Rust-1.95%2B-CE422B?logo=rust)](#building-from-source)
 [![Made with Slint](https://img.shields.io/badge/UI-Slint-2379F4)](https://slint.dev)
-![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-D97757)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-D97757?logo=claude&logoColor=white)
 ![Last commit](https://img.shields.io/github/last-commit/GoboVR/megamix-mod-manager)
 
 > [!WARNING]
